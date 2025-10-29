@@ -21,7 +21,7 @@
 ### 📫 Vamos conversar!
 Se quiser trocar uma ideia sobre programação, estudos ou tecnologia:  
 📧 Me envie uma mensagem por aqui no GitHub!
-@souzamatheus8972@gmail.com
+@matheus.souza.lima05@escola.pr.gov.br
 
 ---
 
